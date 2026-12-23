@@ -50,6 +50,8 @@ export default function RootLayout({
           />
         </noscript>
         {children}
+        {/* Asistente de preguntas frecuentes (faq-assistant/) */}
+        <script src="/tuautoseminuevo-faq.js" defer />
       </body>
     </html>
   );

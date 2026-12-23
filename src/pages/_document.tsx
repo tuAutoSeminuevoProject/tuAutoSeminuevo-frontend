@@ -42,6 +42,8 @@ export default function Document() {
         </noscript>
         <Main />
         <NextScript />
+        {/* Asistente de preguntas frecuentes (faq-assistant/) */}
+        <script src="/tuautoseminuevo-faq.js" defer />
       </body>
     </Html>
   )

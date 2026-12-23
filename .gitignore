@@ -39,3 +39,7 @@ next-env.d.ts
 package-lock.json
 yarn.lock
 pnpm-lock.yaml
+
+# asistente FAQ: se genera en cada build
+/public/tuautoseminuevo-faq.js
+/faq-assistant/dist/

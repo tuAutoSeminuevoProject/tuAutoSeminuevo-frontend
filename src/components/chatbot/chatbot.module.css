@@ -1,7 +1,7 @@
 
 .container {
   width: 90%;
-  height: 10%;
+  height: 60px; /* altura fija: el asistente FAQ se ancla justo arriba de este botón */
   position: fixed;
   z-index: 100;
   bottom: 20px;

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demo · Asistente tuAutoSeminuevo.com</title>
+  <style>
+    /* Estilos agresivos a propósito: el widget (Shadow DOM) no debe verse afectado */
+    body{font-family:Georgia,serif;margin:0;padding:40px 20px;background:#f1f5f9;color:#334155;max-width:760px;margin-inline:auto}
+    button,input,a{color:red!important;font-family:"Comic Sans MS",cursive!important;border-radius:0!important}
+    h1{color:#261F6C}
+  </style>
+</head>
+<body>
+  <h1>Demo del asistente</h1>
+  <p>Esta página simula tu sitio. Abre el botón flotante de la esquina inferior derecha.</p>
+  <p>Prueba: “cuanto cuestan los carros”, “enganxe”, “kiero bender mi coche”, “quiero una pizza”.</p>
+  <button>Botón del sitio (con estilos que no deben afectar al chat)</button>
+
+  <!-- Instalación: una sola etiqueta. Primero ejecuta: node scripts/build.js -->
+  <script src="dist/tuautoseminuevo-faq.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,289 @@
+{
+  "meta": {
+    "marca": "tuAutoSeminuevo.com",
+    "sitio": "https://tuautoseminuevo.com",
+    "saludo": "¡Hola! Soy el asistente de tuAutoSeminuevo.com. Elige un tema o escríbeme tu pregunta.",
+    "sin_coincidencia": "No encontré una respuesta clara a eso. Elige un tema del menú o, si prefieres, te atiende una persona.",
+    "sugerencias": "No estoy seguro de haberte entendido. ¿Alguna de estas preguntas se parece a la tuya?",
+    "despedida": "¡Con gusto! Aquí sigo por si necesitas algo más.",
+    "contacto_humano": {
+      "boton": "Hablar con una persona",
+      "mensaje_whatsapp": "Hola, vengo del asistente de tuAutoSeminuevo.com y me gustaría hablar con un asesor.",
+      "correo": "tuautoseminuevo@gmail.com",
+      "horario": "PENDIENTE"
+    },
+    "categorias": [
+      { "id": "comprar", "boton": "Comprar un auto" },
+      { "id": "pagos", "boton": "Pagos y crédito" },
+      { "id": "vender", "boton": "Vender mi auto" },
+      { "id": "garantia", "boton": "Garantía y confianza" },
+      { "id": "contacto", "boton": "Contacto" }
+    ],
+    "sinonimos": [
+      ["auto", "carro", "coche", "vehiculo", "unidad", "automovil", "seminuevo", "camioneta"],
+      ["precio", "costo", "cuesta", "valor", "cotizacion", "cuanto", "cuestan", "cuestas"],
+      ["mensualidad", "abono", "cuota", "mensual"],
+      ["financiamiento", "credito", "financiar", "prestamo", "financiado"],
+      ["enganche", "anticipo", "inicial"],
+      ["asesor", "persona", "humano", "agente", "vendedor", "ejecutivo", "operador"],
+      ["horario", "hora", "abierto", "abren", "atienden", "cierran", "abrir"],
+      ["ubicacion", "direccion", "ubicado", "sucursal", "lote", "domicilio"],
+      ["garantia", "garantizado", "respaldo"],
+      ["factura", "facturar", "comprobante", "cfdi"],
+      ["prueba", "probar", "test"],
+      ["manejo", "manejar", "conducir"],
+      ["pago", "pagar", "efectivo", "transferencia", "tarjeta", "contado"],
+      ["mecanico", "taller"],
+      ["vender", "vendo", "cotizar", "tasar", "tasacion"],
+      ["cambio", "cambiar", "permuta", "intercambio"],
+      ["revision", "inspeccion", "revisan", "revisado", "revisados", "certificado", "certificados", "certificacion"],
+      ["estafa", "fraude", "seguro", "confiable", "confianza", "legitimo"],
+      ["kilometraje", "kilometros", "km"]
+    ]
+  },
+  "preguntas": [
+    {
+      "id": "que-autos-venden",
+      "categoria": "comprar",
+      "boton": "¿Qué autos venden?",
+      "pregunta": "¿Qué autos venden?",
+      "variantes": ["¿Qué vehículos tienen disponibles?", "¿Qué marcas manejan?", "¿Tienen carros seminuevos?", "¿Qué modelos hay en venta?", "¿Qué tipo de coches ofrecen?"],
+      "respuesta": "Vendemos autos seminuevos revisados, de varias marcas, años y rangos de precio.\nPuedes ver todo el inventario en https://tuautoseminuevo.com/tienda.\nLa disponibilidad puede cambiar, así que confírmala con un asesor.",
+      "siguiente": ["precios", "elegir-auto", "prueba-manejo"]
+    },
+    {
+      "id": "precios",
+      "categoria": "comprar",
+      "boton": "¿Cuáles son precios?",
+      "pregunta": "¿Cuáles son los precios?",
+      "variantes": ["¿Cuánto cuestan los autos?", "¿Qué precio tienen los coches?", "¿Cuánto vale un carro?", "¿Tienen autos baratos?", "¿Cuál es el costo de los vehículos?"],
+      "respuesta": "Cada auto muestra su precio de contado en la tienda.\nPuedes filtrar por marca, año, kilometraje y precio para encontrar el que se ajusta a tu presupuesto.\nVer autos: https://tuautoseminuevo.com/tienda",
+      "siguiente": ["enganche", "elegir-auto"]
+    },
+    {
+      "id": "elegir-auto",
+      "categoria": "comprar",
+      "boton": "¿Cómo elijo mi auto?",
+      "pregunta": "¿Cómo elijo el auto adecuado?",
+      "variantes": ["¿Qué auto me conviene?", "No sé qué carro comprar, ¿me ayudan?", "¿Cómo escojo un coche?", "¿Me recomiendan un auto?", "¿En qué me fijo al comprar un seminuevo?"],
+      "respuesta": "Empieza por tu presupuesto y usa los filtros de la tienda: marca, año, kilometraje y precio.\nRevisa la ficha de cada auto y su simulador de mensualidad.\nSi quieres una recomendación, un asesor te ayuda a decidir.",
+      "siguiente": ["mecanico", "prueba-manejo", "hablar-persona"]
+    },
+    {
+      "id": "prueba-manejo",
+      "categoria": "comprar",
+      "boton": "Prueba de manejo",
+      "pregunta": "¿Puedo hacer una prueba de manejo?",
+      "variantes": ["¿Puedo probar el auto antes de comprarlo?", "¿Cómo agendo una prueba de manejo?", "Quiero manejar un coche antes de decidir", "¿Se puede probar el carro?", "¿Hacen test drive?"],
+      "respuesta": "Sí, te recomendamos probar el auto antes de decidir.\nEscríbenos por WhatsApp o al correo de contacto y un asesor agenda tu prueba contigo.",
+      "siguiente": ["mecanico", "que-revisan", "hablar-persona"]
+    },
+    {
+      "id": "mecanico",
+      "categoria": "comprar",
+      "boton": "Llevar a mi mecánico",
+      "pregunta": "¿Puedo llevar a mi mecánico a revisar el auto?",
+      "variantes": ["¿Puedo traer a mi mecánico?", "¿Me dejan revisar el coche con un taller?", "¿Puedo llevar un experto a ver el carro?", "¿Aceptan que un mecánico lo inspeccione?", "¿Puedo hacerle una revisión por mi cuenta?"],
+      "respuesta": "Sí, puedes traer a tu mecánico de confianza para revisar el auto antes de comprarlo.\nAgenda tu visita con un asesor para que todo esté listo cuando llegues.",
+      "siguiente": ["prueba-manejo", "que-revisan", "hablar-persona"]
+    },
+    {
+      "id": "que-revisan",
+      "categoria": "comprar",
+      "boton": "¿Qué revisan?",
+      "pregunta": "¿Qué revisan en los autos antes de venderlos?",
+      "variantes": ["¿Qué inspección les hacen a los autos?", "¿Los autos están certificados?", "¿Qué tan revisados están los carros?", "¿Qué checan en los vehículos seminuevos?", "¿Cómo sé que el coche está en buen estado?"],
+      "respuesta": "Antes de ponerlo a la venta, revisamos motor, transmisión, frenos y suspensión, entre otros componentes.\nBuscamos que cada auto sea seguro para conducir.",
+      "siguiente": ["mecanico", "garantia", "confiable"]
+    },
+    {
+      "id": "kilometraje",
+      "categoria": "comprar",
+      "boton": "Kilometraje",
+      "pregunta": "¿Qué kilometraje tienen los autos?",
+      "variantes": ["¿Cuántos kilómetros traen los carros?", "¿Los autos tienen poco kilometraje?", "¿Puedo buscar coches por kilometraje?", "¿Cuál es el kilometraje promedio?", "¿Cuánto han recorrido los vehículos?"],
+      "respuesta": "El kilometraje varía según el modelo y el año de cada auto.\nEn la tienda puedes filtrar por kilometraje y ver el dato exacto en la ficha de cada vehículo.",
+      "siguiente": ["que-revisan", "elegir-auto"]
+    },
+    {
+      "id": "enganche",
+      "categoria": "pagos",
+      "boton": "Enganche",
+      "pregunta": "¿De cuánto es el enganche?",
+      "variantes": ["¿Cuánto tengo que dar de enganche?", "¿Cuál es el enganche mínimo?", "¿Con cuánto puedo empezar a pagar?", "¿Qué porcentaje de anticipo piden?", "¿Cuánto es el pago inicial?"],
+      "respuesta": "El enganche empieza desde el 20% del precio del auto.\nPuedes simular tu enganche y tu mensualidad en la ficha de cada auto.",
+      "siguiente": ["plazos", "financiamiento"]
+    },
+    {
+      "id": "plazos",
+      "categoria": "pagos",
+      "boton": "Plazos y meses",
+      "pregunta": "¿A cuántos meses puedo pagar?",
+      "variantes": ["¿Cuáles son los plazos de pago?", "¿Hasta cuántas mensualidades manejan?", "¿Puedo pagar a meses?", "¿Cuánto serían mis mensualidades?", "¿En cuánto tiempo puedo liquidar el auto?"],
+      "respuesta": "Puedes elegir plazos de hasta 48 meses.\nEn la ficha de cada auto, mueve el plazo y el enganche para ver una simulación de tu mensualidad.",
+      "siguiente": ["enganche", "financiamiento", "hablar-persona"]
+    },
+    {
+      "id": "financiamiento",
+      "categoria": "pagos",
+      "boton": "Financiamiento",
+      "pregunta": "¿Qué opciones de financiamiento ofrecen?",
+      "variantes": ["¿Me pueden dar crédito para el auto?", "¿Cómo funciona el financiamiento?", "¿Venden a crédito?", "¿Financian los coches?", "¿Trabajan con bancos?"],
+      "respuesta": "Tenemos varias opciones para adaptarnos a tu bolsillo: financiamiento con instituciones bancarias, arrendamiento y financiamiento directo.\nUn asesor te ayuda a elegir la mejor para ti.",
+      "siguiente": ["enganche", "plazos", "requisitos-credito"]
+    },
+    {
+      "id": "requisitos-credito",
+      "categoria": "pagos",
+      "boton": "Requisitos crédito",
+      "pregunta": "¿Qué requisitos piden para el crédito?",
+      "variantes": ["¿Qué documentos necesito para financiar?", "¿Qué papeles piden para sacar un crédito?", "¿Cómo aplico al financiamiento?", "¿Piden buró de crédito?", "¿Qué necesito para comprar a meses?"],
+      "respuesta": "PENDIENTE: requisitos y documentos para solicitar financiamiento.",
+      "siguiente": ["financiamiento", "hablar-persona"]
+    },
+    {
+      "id": "formas-pago",
+      "categoria": "pagos",
+      "boton": "Formas de pago",
+      "pregunta": "¿Qué formas de pago aceptan?",
+      "variantes": ["¿Puedo pagar con tarjeta?", "¿Aceptan transferencia?", "¿Se puede pagar de contado?", "¿Reciben efectivo?", "¿Cómo puedo pagar el auto?"],
+      "respuesta": "PENDIENTE: formas de pago aceptadas (contado, transferencia, tarjeta, etc.).",
+      "siguiente": ["financiamiento", "hablar-persona"]
+    },
+    {
+      "id": "factura",
+      "categoria": "pagos",
+      "boton": "Factura",
+      "pregunta": "¿Emiten factura?",
+      "variantes": ["¿Me dan factura del auto?", "¿Puedo pedir mi factura?", "¿Dan comprobante de compra?", "¿Cómo obtengo la factura del coche?", "¿Entregan documentos del carro?"],
+      "respuesta": "PENDIENTE: política de facturación y documentos que se entregan con el auto.",
+      "siguiente": ["contrato", "hablar-persona"]
+    },
+    {
+      "id": "contrato",
+      "categoria": "pagos",
+      "boton": "Contrato de compra",
+      "pregunta": "¿Cómo se formaliza la compra?",
+      "variantes": ["¿Firmo algún contrato?", "¿Cómo es el proceso de compra?", "¿Qué pasos sigo para comprar un auto?", "¿Cómo compro un carro con ustedes?", "¿Cómo hago el trato?"],
+      "respuesta": "Primero eliges tu auto y lo revisas o lo pruebas. Después acordamos el precio con un asesor.\nLa compra se formaliza en un contrato de compraventa.",
+      "siguiente": ["formas-pago", "garantia", "hablar-persona"]
+    },
+    {
+      "id": "vender-mi-auto",
+      "categoria": "vender",
+      "boton": "¿Compran mi auto?",
+      "pregunta": "¿Compran mi auto?",
+      "variantes": ["Quiero vender mi carro", "¿Cómo vendo mi coche con ustedes?", "¿Me compran mi auto seminuevo?", "¿Pueden cotizar mi vehículo?", "¿Dónde vendo mi auto?"],
+      "respuesta": "Sí, compramos autos seminuevos.\nLlena el formulario con los datos de tu auto en https://tuautoseminuevo.com/vende-tu-auto y te contactamos.",
+      "siguiente": ["proceso-venta", "cuanto-pagan"]
+    },
+    {
+      "id": "proceso-venta",
+      "categoria": "vender",
+      "boton": "Proceso de venta",
+      "pregunta": "¿Cómo funciona el proceso para vender mi auto?",
+      "variantes": ["¿Qué pasos sigo para vender mi coche?", "¿Cuánto tardan en contactarme?", "¿Cómo es la revisión de mi auto?", "¿Qué sigue después de llenar el formulario?", "¿Cómo me hacen la oferta?"],
+      "respuesta": "1) Envías los datos de tu auto en el formulario.\n2) Te contactamos en menos de 48 horas.\n3) Agendamos una cita y revisamos tu auto en persona.\n4) Recibes una oferta de nuestra parte.",
+      "siguiente": ["cuanto-pagan", "documentos-venta"]
+    },
+    {
+      "id": "cuanto-pagan",
+      "categoria": "vender",
+      "boton": "¿Cuánto me pagan?",
+      "pregunta": "¿Cuánto me pagan por mi auto?",
+      "variantes": ["¿Cuánto vale mi carro?", "¿Me dan una cotización de mi coche?", "¿Cómo calculan el precio de mi auto?", "¿La cotización es final?", "¿Cuánto me ofrecen por mi vehículo?"],
+      "respuesta": "La valoración inicial es una referencia. La oferta final llega después de revisar tu auto en persona.\nEl precio se acuerda entre ambas partes y se formaliza en un contrato de compraventa.",
+      "siguiente": ["proceso-venta", "cambio-auto"]
+    },
+    {
+      "id": "cambio-auto",
+      "categoria": "vender",
+      "boton": "Cambiar mi auto",
+      "pregunta": "¿Puedo dar mi auto a cuenta para comprar otro?",
+      "variantes": ["¿Reciben mi auto como parte de pago?", "¿Puedo cambiar mi coche por uno más nuevo?", "¿Hacen cambios de auto?", "¿Aceptan mi carro a cuenta?", "¿Puedo intercambiar mi vehículo?"],
+      "respuesta": "PENDIENTE: condiciones para recibir un auto a cuenta o hacer un cambio.",
+      "siguiente": ["vender-mi-auto", "hablar-persona"]
+    },
+    {
+      "id": "documentos-venta",
+      "categoria": "vender",
+      "boton": "Docs para vender",
+      "pregunta": "¿Qué documentos necesito para vender mi auto?",
+      "variantes": ["¿Qué papeles piden para comprarme el carro?", "¿Qué debo llevar para vender mi coche?", "¿Necesito factura para vender mi auto?", "¿Qué trámites hay para vender mi vehículo?", "¿Cuáles son los requisitos para vender?"],
+      "respuesta": "PENDIENTE: lista de documentos y requisitos para vender un auto.",
+      "siguiente": ["proceso-venta", "hablar-persona"]
+    },
+    {
+      "id": "confiable",
+      "categoria": "garantia",
+      "boton": "¿Son confiables?",
+      "pregunta": "¿tuAutoSeminuevo.com es confiable?",
+      "variantes": ["¿Es seguro comprar con ustedes?", "¿Me pueden estafar?", "¿Cómo sé que no es fraude?", "¿Son una empresa seria?", "¿Puedo confiar en comprar aquí?"],
+      "respuesta": "Nuestra misión es acabar con las estafas y hacer más sencillo comprar un seminuevo.\nRevisamos cada auto, formalizamos la compra con contrato y puedes traer a tu mecánico antes de decidir.",
+      "siguiente": ["que-revisan", "mecanico", "garantia"]
+    },
+    {
+      "id": "garantia",
+      "categoria": "garantia",
+      "boton": "¿Tienen garantía?",
+      "pregunta": "¿Los autos tienen garantía?",
+      "variantes": ["¿Qué garantía me dan?", "¿Hay garantía en los coches seminuevos?", "¿El carro viene con respaldo?", "¿Cuánto dura la garantía?", "¿Qué pasa si el auto falla después de comprarlo?"],
+      "respuesta": "Los autos pueden incluir una garantía limitada.\nSus condiciones se especifican en el contrato de compraventa, así que pide los detalles a un asesor antes de comprar.",
+      "siguiente": ["que-cubre-garantia", "contrato", "hablar-persona"]
+    },
+    {
+      "id": "que-cubre-garantia",
+      "categoria": "garantia",
+      "boton": "¿Qué cubre?",
+      "pregunta": "¿Qué cubre la garantía y cuánto dura?",
+      "variantes": ["¿Qué incluye la garantía?", "¿Por cuánto tiempo tengo garantía?", "¿Cubre el motor y la transmisión?", "¿Cómo hago válida mi garantía?", "¿Qué no cubre la garantía?"],
+      "respuesta": "PENDIENTE: cobertura, duración y proceso para hacer válida la garantía.",
+      "siguiente": ["garantia", "hablar-persona"]
+    },
+    {
+      "id": "devoluciones",
+      "categoria": "garantia",
+      "boton": "Devoluciones",
+      "pregunta": "¿Puedo cambiar o devolver el auto?",
+      "variantes": ["¿Aceptan devoluciones?", "¿Me arrepentí, puedo regresar el coche?", "¿Puedo cambiar el carro por otro?", "¿Hay política de devolución?", "¿Me devuelven mi dinero?"],
+      "respuesta": "PENDIENTE: política de cambios y devoluciones.",
+      "siguiente": ["garantia", "hablar-persona"]
+    },
+    {
+      "id": "hablar-persona",
+      "categoria": "contacto",
+      "boton": "Hablar con alguien",
+      "pregunta": "¿Cómo hablo con una persona?",
+      "variantes": ["Quiero hablar con un asesor", "¿Me pueden atender por WhatsApp?", "¿Cómo los contacto?", "Necesito atención personalizada", "¿Cuál es su número o correo?"],
+      "respuesta": "Un asesor te atiende por WhatsApp.\nTambién puedes escribirnos a tuautoseminuevo@gmail.com o usar el formulario en https://tuautoseminuevo.com/contacto.",
+      "siguiente": ["horario", "ubicacion"]
+    },
+    {
+      "id": "horario",
+      "categoria": "contacto",
+      "boton": "Horario de atención",
+      "pregunta": "¿Cuál es su horario?",
+      "variantes": ["¿A qué hora abren?", "¿Hasta qué hora atienden?", "¿Abren los fines de semana?", "¿Qué días trabajan?", "¿Cuándo puedo ir a ver un auto?"],
+      "respuesta": "PENDIENTE: días y horario de atención.",
+      "siguiente": ["ubicacion", "hablar-persona"]
+    },
+    {
+      "id": "ubicacion",
+      "categoria": "contacto",
+      "boton": "Ubicación",
+      "pregunta": "¿Dónde están ubicados?",
+      "variantes": ["¿Cuál es su dirección?", "¿Dónde puedo ver los autos?", "¿Tienen sucursal o lote?", "¿En qué parte de la ciudad están?", "¿Cómo llego con ustedes?"],
+      "respuesta": "PENDIENTE: dirección y referencias para llegar (los autos se ofrecen en CDMX).",
+      "siguiente": ["horario", "hablar-persona"]
+    },
+    {
+      "id": "envios",
+      "categoria": "contacto",
+      "boton": "Autos fuera de CDMX",
+      "pregunta": "¿Venden o envían autos fuera de la CDMX?",
+      "variantes": ["¿Hacen envíos a otros estados?", "Vivo fuera de la ciudad, ¿puedo comprar?", "¿Llevan el auto hasta mi casa?", "¿Entregan el coche en provincia?", "¿Venden a todo el país?"],
+      "respuesta": "PENDIENTE: cobertura, costo y tiempos de entrega fuera de CDMX.",
+      "siguiente": ["hablar-persona"]
+    }
+  ]
+}
