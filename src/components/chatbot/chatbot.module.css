@@ -25,6 +25,7 @@
   .whatsbutton {
     width: 60px;
     height: 60px;
+    flex-shrink: 0; /* evita que el contenedor flex lo aplaste y quede ovalado */
     display: flex;
     flex-direction: row;
     align-items: center;
