@@ -1,4 +1,4 @@
-
+/* Sin CSS anidado: el minificador de producción descartaba display:flex/align-items del botón */
 .container {
   width: 90%;
   height: 60px; /* altura fija: el asistente FAQ se ancla justo arriba de este botón */
@@ -11,35 +11,42 @@
   align-items: center;
   justify-content: space-between;
   gap: 10px;
+}
 
-  .message {
-    width: 90%;
-    background-color: white;
-    box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
-    padding: 15px;
-    border-radius: 20px;
-  }
-  .hidden {
-    visibility: hidden;
-  }
-  .whatsbutton {
-    width: 60px;
-    height: 60px;
-    flex-shrink: 0; /* evita que el contenedor flex lo aplaste y quede ovalado */
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: center;
-    background-color: #25d366;
-    border-radius: 999px;
-    padding: 5px;
-    .icon {
-      font-size: 30px;
-      color: white;
-    }
-    cursor: pointer;
-  }
-  @media screen and (min-width: 768px) { 
+.message {
+  width: 90%;
+  background-color: white;
+  box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  padding: 15px;
+  border-radius: 20px;
+}
+
+.hidden {
+  visibility: hidden;
+}
+
+.whatsbutton {
+  width: 60px;
+  height: 60px;
+  flex: 0 0 60px; /* no se encoge: evita que quede ovalado */
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  background-color: #25d366;
+  border-radius: 999px;
+  padding: 0;
+  cursor: pointer;
+}
+
+.icon {
+  display: block;
+  font-size: 30px;
+  color: white;
+}
+
+@media screen and (min-width: 768px) {
+  .container {
     width: 30%;
   }
 }
